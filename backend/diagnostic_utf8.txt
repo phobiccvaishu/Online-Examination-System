@@ -1,0 +1,41 @@
+﻿Γùç injected env (6) from .env // tip: Γîü auth for agents [www.vestauth.com]
+--- TABLE STRUCTURE DIAGNOSTIC ---
+
+TABLE: exam
+ - exam_id: int
+ - exam_name: varchar(100)
+ - exam_date: date
+ - exam_duration: int
+ - total_marks: int
+ - admin_id: int
+
+TABLE: question
+ - question_id: int
+ - question_text: text
+ - optionA: varchar(100)
+ - optionB: varchar(100)
+ - optionC: varchar(100)
+ - optionD: varchar(100)
+ - correct_option: char(1)
+ - marks: int
+ - exam_id: int
+
+TABLE: result
+ - result_id: int
+ - student_id: int
+ - exam_id: int
+ - score: int
+ - percentage: float
+ - status: varchar(20)
+ - created_at: timestamp
+
+TABLE: student_answers
+ - id: int
+ - student_id: int
+ - exam_id: int
+ - question_id: int
+ - chosen_option: char(1)
+
+TABLE: ai_alerts - DOES NOT EXIST
+
+TABLE: alerts - DOES NOT EXIST
